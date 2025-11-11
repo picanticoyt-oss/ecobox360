@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estado del Proyecto Ecobox</title>
+    <!-- Carga de Tailwind CSS para un diseño moderno y responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Usando una fuente moderna y legible */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Fondo gris claro */
+        }
+        /* Estilo personalizado para un efecto visual atractivo */
+        .status-card {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 0 10px 0 rgba(0, 0, 0, 0.04);
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%); /* Gradiente verde Ecobox */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <!-- Contenedor Principal Centrado y Responsive -->
+    <div class="w-full max-w-md">
+
+        <div class="status-card p-8 sm:p-10 rounded-xl text-white text-center">
+            
+            <!-- Icono Grande de Progreso (Un rayo de energía/idea) -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto mb-4 text-white" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.832 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.832-1.573l7-10a1 1 0 011.132-.38z" clip-rule="evenodd" />
+            </svg>
+
+            <!-- Título del Proyecto -->
+            <h1 class="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">
+                Proyecto Ecobox: Recompensas
+            </h1>
+
+            <!-- Mensaje de Estado Principal -->
+            <p class="text-xl sm:text-2xl font-semibold mb-6">
+                ¡Gran Noticia!
+            </p>
+            
+            <p class="text-lg sm:text-xl font-medium mb-8">
+                El sistema de recompensas Ecobox está <span class="underline decoration-yellow-300 decoration-4">en proceso de desarrollo</span>.
+            </p>
+
+            <!-- Llamada a la Acción/Expectativa -->
+            <div class="bg-white text-gray-800 p-4 rounded-lg">
+                <p class="text-base font-medium">
+                    Nuestro equipo está trabajando arduamente para crear una experiencia increíble. 
+                    ¡Estén atentos a las actualizaciones!
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
